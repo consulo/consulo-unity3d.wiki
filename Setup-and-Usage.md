@@ -72,4 +72,13 @@ Fatal error! It looks like another Unity instance is running with this project o
  - Back in the Unity Editor, run the scene.
  - Cause the breakpoint to trigger, and you'll notice that execution pauses at the breakpoint, with the full call stack available to Consulo. 
 
-
+### Standalone debugging with Consulo
+ - From within the Unity Editor, go to the File menu and select 'Build Settings'
+ - Select your platform, and then enable both 'Script Debugging' and 'Development Build'
+ - Select 'Build' and choose the destination to save the .exe
+ - Now launch the .exe by double-clicking on it.
+ - If a 'launcher' window comes up allowing you to change resolution, etc, continue past this so that the game itself actually launches.
+ - Now switch to Consulo, and click the 'Attach to Process' button (top-right of screen): ![](http://snag.gy/une0O.jpg)
+- Select the appropriate process, i.e. 'WindowsPlayer-<your computer name>', and press OK.
+- You are now debugging the standalone program from within Consulo.
+  - Note: To use breakpoints, you must have them saved to the file BEFORE building the project from within Unity. Any code changes will require a manual rebuild from within the Unity Editor (with 'Script Debugging' enabled), as debugging on a standalone build cannot currently be enabled from within the Unity batch loader Consulo uses.
