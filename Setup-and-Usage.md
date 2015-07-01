@@ -54,5 +54,6 @@ If 'Unity3D' does not exist, do the following:
 
 - Launch Unity Editor
 - Launch Consulo
-- Select the "Run Configuration" drop-down in the top-right part of Consulo (see picture)
-![](http://pasteboard.co/1COTapzs.png)
+- Select the "Run Configuration" drop-down in the top-right part of Consulo:
+![](http://snag.gy/YT05K.jpg)
+- 
