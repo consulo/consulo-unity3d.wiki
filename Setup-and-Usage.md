@@ -11,8 +11,6 @@ If 'Unity3D' does not exist, do the following:
    - Unity3D
    - C#
    - .NET Core
-   - Microsoft .NET
-   - Mono .NET
    - Spellchecker
    - XML
    - IntelliLang
@@ -22,7 +20,7 @@ If 'Unity3D' does not exist, do the following:
 - Once everything has been installed, close the settings window and restart Consulo.
 
 ### Locating the Unity SDK
-
+Note: If Unity3D is installed to its default location, Consulo will locate it automatically and this step may be skipped.
  - Create a new empty project
  - File Menu -> Project Structure
  - Under 'Bundles', locate 'Unity3D'
