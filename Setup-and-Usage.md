@@ -29,6 +29,14 @@ If 'Unity3D' does not exist, do the following:
  - Right-click 'Unity3D', select 'Add New SDK' -> 'Unity3D'
  - In the dialogue box that opens, select your Unity install directory and press Ok
 
+### Manually Importing a Unity Project
+
+ - From the File Menu, select 'Import Project"
+ - Select the root directory of your Unity Project, press OK
+ - You'll be prompted to 'Import project from external model' - choose Unity3D, then OK.
+ - On the next window, ensure the correct Unity SDK is selected, and press Finish.
+ - The project is now opened in Consulo
+
 ### Configuring Consulo as the external script editor for Unity
 
 - Launch Unity Editor
@@ -42,12 +50,9 @@ If 'Unity3D' does not exist, do the following:
 - Close the preferences window
 - Now whenever you double-click a script from within Unity (or right-click and select 'Edit Script', Consulo will be launched and the specific script file will be opened.
 
-### Manually Importing a Unity Project
+### Running the game from Consulo
 
- - From the File Menu, select 'Import Project"
- - Select the root directory of your Unity Project, press OK
- - You'll be prompted to 'Import project from external model' - choose Unity3D, then OK.
- - On the next window, ensure the correct Unity SDK is selected, and press Finish.
- - The project is now opened in Consulo
-
- 
+- Launch Unity Editor
+- Launch Consulo
+- Select the "Run Configuration" drop-down in the top-right part of Consulo (see picture)
+![](http://pasteboard.co/1COTapzs.png)
