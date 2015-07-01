@@ -61,9 +61,15 @@ If 'Unity3D' does not exist, do the following:
 - Choose 'Unity Application", then press OK to close the window.
 - Next, select the "Attach to Process" button in the top-right: ![](http://snag.gy/une0O.jpg)
 - Select 'Unity.exe' and press Ok.
-- Now you can run the application from within Consulo using the green triangle run button next to the Run Configurations drop-down.
+- Now you can run the application from within Consulo using the green triangle button: ![](http://snag.gy/omasK.jpg)
   - Note, if you get a compilation error, the logfile (located under C:\Users\<name>\AppData\Local\Unity\Editor\Editor.log) may indicate "Aborting batchmode due to failure:
 Fatal error! It looks like another Unity instance is running with this project open."  This is currently a bug. You will have to close Unity Editor in order to launch the game from Consulo.
 
 ### Debugging with Consulo
+ - From within the Unity Editor, select a script in your project and edit it using Consulo (see earlier instructions on how to link Consulo as a Script Editor for Unity)
+ - Now change around some code, and add a breakpoint somewhere you can control.
+ - Once done, save the code from within Consulo.
+ - Back in the Unity Editor, run the scene.
+ - Cause the breakpoint to trigger, and you'll notice that execution pauses at the breakpoint, with the full call stack available to Consulo. 
+
 
