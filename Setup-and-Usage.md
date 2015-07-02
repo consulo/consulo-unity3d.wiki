@@ -48,22 +48,8 @@ Note: If Unity3D is installed to its default location, Consulo will locate it au
 - Close the preferences window
 - Now whenever you double-click a script from within Unity (or right-click and select 'Edit Script', Consulo will be launched and the specific script file will be opened.
 
-### Running the game from Consulo
-
-- Launch Unity Editor
-- Launch Consulo
-- Select the "Run Configuration" drop-down in the top-right part of Consulo:
-![](http://snag.gy/YT05K.jpg)
-- Select "Edit Configurations"
-- Click the Green Plus icon at the top-left of the window that appears
-- Choose 'Unity Application", then press OK to close the window.
-- Next, select the "Attach to Process" button in the top-right: ![](http://snag.gy/une0O.jpg)
-- Select 'Unity.exe' and press Ok.
-- Now you can run the application from within Consulo using the green triangle button: ![](http://snag.gy/omasK.jpg)
-  
- >Note, if you get a compilation error, the logfile (located under C:\Users\name>\AppData\Local\Unity\Editor\Editor.log) may indicate the following: "Aborting batchmode due to failure: Fatal error! It looks like another Unity instance is running  with this project open." This is currently a bug. You will have to close Unity Editor in to launch the game from Consulo.
-
 ### Debugging with Consulo
+
  - From within the Unity Editor, select a script in your project and edit it using Consulo (see earlier instructions on how to link Consulo as a Script Editor for Unity)
  - Now change around some code, and add a breakpoint somewhere you can control.
  - Once done, save the code from within Consulo.
