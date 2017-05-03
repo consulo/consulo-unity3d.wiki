@@ -6,7 +6,7 @@ First of all, you need Reimport project via action "Re-import Unity Project"
 
 ![](http://klikr.org/cd0b01d6586d3886d16fb9b86518.png)
 
-# After import
+## After import
 
 After import you will see, new Run Configuration "Attach to Unity Editor"
 
