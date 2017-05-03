@@ -3,6 +3,7 @@ This wiki for Consulo users with Unity plugin #1688 or higher
 ## Reimport project
 
 First of all, you need Reimport project via action "Re-import Unity Project"
+![](http://klikr.org/2ce79868974be58a7129f993dcbc.png)
 
 ![](http://klikr.org/2ce79868974be58a7129f993dcbc.png)
  
