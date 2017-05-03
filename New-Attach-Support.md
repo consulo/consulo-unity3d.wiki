@@ -15,7 +15,7 @@ First of all, you need Reimport project via action "Re-import Unity Project"
 
 ## After import
 
-After import you will see, new Run Configuration "Attach to Unity Editor"
+After import you will see, new Run Configuration "Attach to Unity Editor". For debugging - you need click Debug (green bug without unity icon)
 
 ![](http://klikr.org/10ec02d43ed82f822d0d1d8099a1.png)
 
@@ -27,6 +27,9 @@ And see new settings
 
 ![](http://klikr.org/2ce79868974be58a7129f993dcbc.png)
  
+
+# PS
+Old Unity attach will be dropped after few weeks
 
 
 
