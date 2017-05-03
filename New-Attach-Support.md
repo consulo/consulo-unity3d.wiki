@@ -1,5 +1,12 @@
 This wiki for Consulo users with Unity plugin #1688 or higher
 
+## Reasons
+
+ * Strange action "Unity attach" almost without settings. Settings "Attach to first process" not working if more than one process running on host (like UnityEditor, and some debug process)
+ * Wanna unify Unity Attach
+ * Add settings for Unity Attach. In new unity attach - you can specify what you want. Attach to **Unity Editor**, or to specified **process with name**, or **select process from dialog** 
+
+
 ## Reimport project
 
 First of all, you need Reimport project via action "Re-import Unity Project"
