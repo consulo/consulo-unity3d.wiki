@@ -1,4 +1,4 @@
-This wiki for Consulo users with Unity plugin #1688 or higher
+This wiki is for Consulo users with Unity plugin #1688 or higher
 
 ## Reasons
 
