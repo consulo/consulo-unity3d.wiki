@@ -1,5 +1,9 @@
 This wiki is for Consulo users with Unity plugin #1688 or higher
 
+## Note
+
+Previous attach mode was dropped
+
 ## Reasons
 
  * Strange action "Unity attach" almost without settings. Settings "Attach to first process" not working if more than one process running on host (like UnityEditor, and some debug process)
